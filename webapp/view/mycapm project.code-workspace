@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../mycapm"
+		},
+		{
+			"name": "project1",
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}
